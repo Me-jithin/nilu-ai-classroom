@@ -1,0 +1,24 @@
+{
+  "name": "Nilu's AI Classroom",
+  "short_name": "Nilu AI",
+  "description": "Learn AI and pattern recognition with Nilu the baby elephant!",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0b10",
+  "theme_color": "#FFC857",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
